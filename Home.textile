@@ -7,7 +7,7 @@ h2. Getting Started
 h2. APB Development
 
 * Bug reports and patches: [[Bugs]]
-* Things to do: [[Todo]]
+* Things to do: [[Development-todo-list]]
 
 h2. Suggestions
 
