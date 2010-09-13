@@ -1,30 +1,30 @@
-* Create Web Site
-** Installer (.bz/zip)
-** Documentation
-** Javadoc
-** Basic Information about the project
-** Hosting
+h4. Create Web Site
+* Installer (.bz/zip)
+* Documentation
+* Javadoc
+* Basic Information about the project
+* Hosting
 
-* Complete Documentation (**Natalia/Carolina**)
-** PDF
-** Javadoc (**Sebastian**)
+h4. Complete Documentation (**Natalia/Carolina**)
+* PDF
+* Javadoc (**Sebastian**)
 
-* Bug Tracking 
+h4.  Bug Tracking 
 Research about free bug tracking tools
 
-* Complete and add new functionalities
-** WAR (**DiegoF**)
-** IDE's
-*** Eclipse (**Victor**) /  Jdev / NetBeans / etc..
-*** Plug-Ins 
-**** IDEA (**Lecko**)
-** Expand and create new Tasks
-** New Targets
-*** Ant Task (**Nacho**)
-*** Run application like a main from APB
-*** Dependencies reports (Graph / Thirdparties)
-** Integration Test / Continue Tests
-** Modules owners
-** Code Inspection
-** 'Prototype/Template' generation
+h4.  Complete and add new functionalities
+* WAR (**DiegoF**)
+* IDE's
+** Eclipse (**Victor**) /  Jdev / NetBeans / etc..
+** Plug-Ins 
+*** IDEA (**Lecko**)
+* Expand and create new Tasks
+* New Targets
+** Ant Task (**Nacho**)
+** Run application like a main from APB
+** Dependencies reports (Graph / Thirdparties)
+* Integration Test / Continue Tests
+* Modules owners
+* Code Inspection
+* 'Prototype/Template' generation
 * Parallel processing
