@@ -1,18 +1,19 @@
-h4. Create Web Site
+h2. Create Web Site
+
 * Installer (.bz/zip)
 * Documentation
 * Javadoc
 * Basic Information about the project
 * Hosting
 
-h4. Complete Documentation (**Natalia/Carolina**)
+h2. Complete Documentation (**Natalia/Carolina**)
 * PDF
 * Javadoc (**Sebastian**)
 
-h4.  Bug Tracking 
+h2.  Bug Tracking 
 Research about free bug tracking tools
 
-h4.  Complete and add new functionalities
+h2.  Complete and add new functionalities
 * WAR (**DiegoF**)
 * IDE's
 ** Eclipse (**Victor**) /  Jdev / NetBeans / etc..
