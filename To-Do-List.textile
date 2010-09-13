@@ -20,6 +20,7 @@ h2.  Complete and add new functionalities
 ** Plug-Ins 
 *** IDEA (**Lecko**)
 * Expand and create new Tasks
+* Compile and run APB on cygwin (**Nacho y Gustavo**)
 * New Targets
 ** Ant Task (**Nacho**)
 ** Run application like a main from APB
