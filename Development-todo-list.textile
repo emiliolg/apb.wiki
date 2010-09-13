@@ -1,0 +1,5 @@
+|_. Item |_. Priority |_. Description |_. Collaborators |
+| Tutorial | *{color:red} Critical | Create a tutorial | | 
+| Unit tests | high | Create a good set of unit tests and samples |   |
+| Repository | high | Integrate with maven and eventually other module repositories | |  
+| Javadoc | medium | Provide as much internal documentation as possible | emiliolg |
