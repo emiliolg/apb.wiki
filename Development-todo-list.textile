@@ -1,5 +1,8 @@
 |_. Item |_. Priority |_. Description |_. Collaborators |
-| Tutorial | *{color:red} Critical | Create a tutorial | | 
-| Unit tests | high | Create a good set of unit tests and samples |   |
-| Repository | high | Integrate with maven and eventually other module repositories | |  
+| Tutorial | *{color:red}Critical* | Create a tutorial  | none yet |
+| Unit tests | high | Create a good set of unit tests and samples | none yet  |
+| Repository | high | Integrate with maven and eventually other module repositories | none yet  |
 | Javadoc | medium | Provide as much internal documentation as possible | emiliolg |
+| TestNG | low | Integrate with the TestNG framework | none yet |
+| Eclipse| | medium | Generate Eclipse modules | none yet |
+| WAR |  *{color:red}Critical* | Support Package type WAR | none yet | 
