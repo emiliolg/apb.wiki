@@ -4,6 +4,6 @@
 | Repository | high | Integrate with maven and eventually other module repositories | none yet  |
 | Javadoc | medium | Provide as much internal documentation as possible | emiliolg |
 | TestNG | low | Integrate with the TestNG framework | none yet |
-| Eclipse| | medium | Generate Eclipse modules | none yet |
+| Eclipse| medium | Generate Eclipse modules | none yet |
 | WAR |  *{color:red}Critical* | Support Package type WAR | none yet |
 | Pluggins | medium | Enable a mechanism to add new functionality through plugins | Done! emiliolg | 
